@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reels editor — portfolio</title>
+<link rel="preload" href="fonts/Inter-Variable.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="preload" href="fonts/EditorialToday-Italic.ttf" as="font" type="font/ttf" crossorigin>
+<link rel="stylesheet" href="css/studio.css">
+</head>
+<body>
+
+<div class="field" aria-hidden="true">
+  <span class="orb orb--a"></span>
+  <span class="orb orb--b"></span>
+  <span class="orb orb--c"></span>
+</div>
+<div class="cursor" aria-hidden="true"></div>
+
+<nav class="nav">
+  <a class="nav-mark" href="#top"><span class="dot"></span>Sathya</a>
+  <div class="nav-links">
+    <a href="#work">Work</a>
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+  </div>
+  <a class="btn btn--sm" href="#contact">Get in touch</a>
+</nav>
+
+<main id="top">
+
+  <section class="hero reveal">
+    <div class="hero-copy">
+    <span class="pill"><i class="live-dot"></i>Available for new projects</span>
+    <h1 class="h1">
+      Reels that earn<br>
+      the <em class="grad">next</em> second
+    </h1>
+    <p class="lead">I'm a short-form editor working in business and editorial video — interviews,
+      explainers and brand features cut for vertical, paced to the sound and captioned so they
+      land on mute.</p>
+    <div class="hero-cta">
+      <a class="btn" href="#work">See the work</a>
+      <a class="btn btn--ghost" href="#contact">Start a project</a>
+    </div>
+    <ul class="chips">
+      <li><b>120+</b><span>reels cut</span></li>
+      <li><b>8M+</b><span>views edited</span></li>
+      <li><b>48h</b><span>first draft</span></li>
+      <li><b>30+</b><span>clients</span></li>
+    </ul>
+    </div>
+
+    <a class="hero-reel" href="#work" aria-label="See the work">
+      <span class="hero-stack">
+        <span class="hero-ring">
+          <span class="hero-face hero-face--01">
+            <video class="hero-video" data-src="media/ring-01.mp4"
+                   muted loop playsinline preload="none" tabindex="-1"></video>
+          </span>
+          <span class="hero-face hero-face--02">
+            <video class="hero-video" data-src="media/ring-02.mp4"
+                   muted loop playsinline preload="none" tabindex="-1"></video>
+          </span>
+          <span class="hero-face hero-face--03">
+            <video class="hero-video" data-src="media/ring-03.mp4"
+                   muted loop playsinline preload="none" tabindex="-1"></video>
+          </span>
+          <span class="hero-face hero-face--04">
+            <video class="hero-video" data-src="media/ring-04.mp4"
+                   muted loop playsinline preload="none" tabindex="-1"></video>
+          </span>
+          <span class="hero-face hero-face--05">
+            <video class="hero-video" data-src="media/ring-05.mp4"
+                   muted loop playsinline preload="none" tabindex="-1"></video>
+          </span>
+        </span>
+      </span>
+    </a>
+  </section>
+
+  <div class="ticker" aria-hidden="true">
+    <div class="ticker-row">
+      <span>Hook engineering</span><i></i><span>Beat-matched pacing</span><i></i><span>Burned-in captions</span><i></i><span>Sound design</span><i></i><span>Colour grade</span><i></i><span>Retention edits</span><i></i>
+      <span>Hook engineering</span><i></i><span>Beat-matched pacing</span><i></i><span>Burned-in captions</span><i></i><span>Sound design</span><i></i><span>Colour grade</span><i></i><span>Retention edits</span><i></i>
+    </div>
+  </div>
+
+  <section class="sec" id="work">
+    <header class="sec-head reveal">
+      <span class="eyebrow">Selected work</span>
+      <h2 class="h2">Recent <em class="grad">cuts</em></h2>
+    </header>
+
+    <div class="stack">
+      <article class="piece reveal">
+        <button class="piece-media" data-full="media/reel-01.mp4" aria-label="Play the Confluence+ interview cut">
+          <video class="prev" data-src="media/reel-01-preview.mp4" poster="media/reel-01-poster.webp" muted loop playsinline preload="none"></video>
+          <span class="ratio">9:16</span><span class="play"></span>
+        </button>
+        <div class="piece-body">
+          <span class="piece-no">01</span>
+          <h3>Confluence+ — interview series</h3>
+          <p>A long-form panel interview cut down to a single argument. Editorial serif captions
+            set the key phrase while the speaker is still saying it, so the point lands on mute.</p>
+          <ul class="tags"><li>Interview</li><li>Kinetic type</li><li>Vertical</li></ul>
+          <span class="piece-metric"><b>0:49</b> cut from long-form panel</span>
+        </div>
+      </article>
+      <article class="piece reveal">
+        <button class="piece-media" data-full="media/reel-02.mp4" aria-label="Play the Echelon economic outlook explainer">
+          <video class="prev" data-src="media/reel-02-preview.mp4" poster="media/reel-02-poster.webp" muted loop playsinline preload="none"></video>
+          <span class="ratio">9:16</span><span class="play"></span>
+        </button>
+        <div class="piece-body">
+          <span class="piece-no">02</span>
+          <h3>Echelon — economic outlook</h3>
+          <p>Three speakers, two strands of b-roll and a set of built-from-scratch gauges and
+            charts, cut so the data reads as argument rather than decoration.</p>
+          <ul class="tags"><li>Explainer</li><li>Motion design</li><li>Data viz</li></ul>
+          <span class="piece-metric"><b>2:21</b> economics explainer</span>
+        </div>
+      </article>
+      <article class="piece reveal">
+        <button class="piece-media" data-full="media/reel-03.mp4" aria-label="Play the Echelon renewables feature">
+          <video class="prev" data-src="media/reel-03-preview.mp4" poster="media/reel-03-poster.webp" muted loop playsinline preload="none"></video>
+          <span class="ratio">9:16</span><span class="play"></span>
+        </button>
+        <div class="piece-body">
+          <span class="piece-no">03</span>
+          <h3>Echelon — renewables feature</h3>
+          <p>Aerial plates graded warm and slowed just under real time, cut so the turbines fall
+            on the beat of the narration rather than fighting it.</p>
+          <ul class="tags"><li>Editorial</li><li>Grade</li><li>Aerial b-roll</li></ul>
+          <span class="piece-metric"><b>1:39</b> feature cut</span>
+        </div>
+      </article>
+      <article class="piece reveal">
+        <button class="piece-media" data-full="media/reel-04.mp4" aria-label="Play the Echelon budget explainer">
+          <video class="prev" data-src="media/reel-04-preview.mp4" poster="media/reel-04-poster.webp" muted loop playsinline preload="none"></video>
+          <span class="ratio">9:16</span><span class="play"></span>
+        </button>
+        <div class="piece-body">
+          <span class="piece-no">04</span>
+          <h3>Echelon — budget and tax explainer</h3>
+          <p>Dense fiscal policy made watchable: the question held on screen, the answer broken
+            into highlighted phrases, archive and flag plates covering every edit.</p>
+          <ul class="tags"><li>Explainer</li><li>Burned-in captions</li><li>Finance</li></ul>
+          <span class="piece-metric"><b>1:43</b> interview explainer</span>
+        </div>
+      </article>
+      <article class="piece reveal">
+        <button class="piece-media" data-full="media/reel-05.mp4" aria-label="Play the WindForce feature">
+          <video class="prev" data-src="media/reel-05-preview.mp4" poster="media/reel-05-poster.webp" muted loop playsinline preload="none"></video>
+          <span class="ratio">9:16</span><span class="play"></span>
+        </button>
+        <div class="piece-body">
+          <span class="piece-no">05</span>
+          <h3>WindForce — open market feature</h3>
+          <p>A corporate story told as editorial. Wide aerials carry the scale, caption highlights
+            carry the numbers, and the cut never stops moving long enough to lose the viewer.</p>
+          <ul class="tags"><li>Corporate</li><li>Aerial</li><li>Captions</li></ul>
+          <span class="piece-metric"><b>1:25</b> brand feature</span>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <section class="sec" id="services">
+    <header class="sec-head reveal">
+      <span class="eyebrow">Services</span>
+      <h2 class="h2">What you're <em class="grad">buying</em></h2>
+    </header>
+
+    <div class="bento">
+      <div class="cell cell--wide reveal">
+        <span class="cell-no">01</span>
+        <h3>Reel editing</h3>
+        <p>Hook-first assembly, beat-matched pacing, j-cuts and frame-accurate trims. The core
+          service — raw files in, finished vertical out.</p>
+        <ul class="tags"><li>From $50 / reel</li></ul>
+      </div>
+      <div class="cell cell--accent reveal">
+        <span class="cell-no">02</span>
+        <h3>Monthly retainer</h3>
+        <p>8–20 reels a month, fixed slots, one revision each.</p>
+        <ul class="tags"><li>Best value</li></ul>
+      </div>
+      <div class="cell reveal">
+        <span class="cell-no">03</span>
+        <h3>Captions &amp; motion</h3>
+        <p>Burned-in subtitles, kinetic type, lower thirds.</p>
+      </div>
+      <div class="cell reveal">
+        <span class="cell-no">04</span>
+        <h3>Sound design</h3>
+        <p>Cleanup, SFX, music bed, loudness tuned for phone speakers.</p>
+      </div>
+      <div class="cell reveal">
+        <span class="cell-no">05</span>
+        <h3>Colour</h3>
+        <p>Match, grade, skin-safe contrast for small screens.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec--about" id="about">
+    <div class="about reveal">
+      <span class="eyebrow">About</span>
+      <h2 class="h2">Three seconds decide everything. I spend hours on <em class="grad">those three</em>.</h2>
+      <p>I cut short-form for business and editorial publishers and the brands they cover —
+        interviews, policy explainers and corporate features, from a desk in Colombo. The job
+        isn't trimming clips: it's engineering attention. Where the hook lands, where the
+        silence goes, which frame earns the next one.</p>
+      <p>You send raw footage and a goal. I send a first cut in 48 hours, with one revision
+        included and the project file if you want it.</p>
+    </div>
+    <div class="steps reveal">
+      <div class="step"><b>01</b><span>Send footage</span><em>Drive, Dropbox, WeTransfer — whatever you use.</em></div>
+      <div class="step"><b>02</b><span>First cut in 48h</span><em>Fully captioned and graded, ready to post.</em></div>
+      <div class="step"><b>03</b><span>One revision</span><em>Timestamped notes, turned around same day.</em></div>
+      <div class="step"><b>04</b><span>Delivery</span><em>Platform-ready exports, plus the project file.</em></div>
+    </div>
+  </section>
+
+  <section class="sec" id="contact">
+    <div class="cta reveal">
+      <span class="eyebrow">Contact</span>
+      <h2 class="h2">Send me the <em class="grad">footage</em></h2>
+      <p class="lead">Tell me what it's for and roughly how long it should run. If it's a fit,
+        you'll have a first cut inside two days.</p>
+      <div class="cta-links">
+        <a class="link-card" href="mailto:tuskerlablk@gmail.com"><span>Email</span><b>tuskerlablk@gmail.com</b></a>
+        <a class="link-card" href="https://wa.me/94752240225" target="_blank" rel="noopener"><span>WhatsApp</span><b>+94 75 224 0225</b></a>
+        <a class="link-card" href="https://instagram.com/sathyamoorthy_kalaichelvan" target="_blank" rel="noopener"><span>Instagram</span><b>@sathyamoorthy_kalaichelvan</b></a>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Video player" hidden>
+  <button class="lb-close" id="lbClose" aria-label="Close video">&times;</button>
+  <video id="lbVideo" controls playsinline preload="none"></video>
+</div>
+
+<footer class="foot">
+  <span>© 2026 — Reels editing</span>
+  <span>First cut in 48 hours · One revision included</span>
+</footer>
+
+<script>
+(function(){
+  var io;
+  if ('IntersectionObserver' in window){
+    io = new IntersectionObserver(function(es){
+      es.forEach(function(e){ if (e.isIntersecting){ e.target.classList.add('is-in'); io.unobserve(e.target); } });
+    }, {threshold: 0.18, rootMargin: '0px 0px -8% 0px'});
+    document.querySelectorAll('.reveal').forEach(function(el){ io.observe(el); });
+  } else {
+    document.querySelectorAll('.reveal').forEach(function(el){ el.classList.add('is-in'); });
+  }
+
+  var fine = window.matchMedia('(pointer:fine)').matches;
+  if (fine){
+    var cur = document.querySelector('.cursor');
+    var tx=0, ty=0, cx=0, cy=0, on=false;
+    document.addEventListener('mousemove', function(e){
+      tx=e.clientX; ty=e.clientY;
+      if(!on){ on=true; cur.classList.add('on'); }
+    }, {passive:true});
+    document.querySelectorAll('a,.piece,.cell').forEach(function(el){
+      el.addEventListener('mouseenter', function(){ cur.classList.add('big'); });
+      el.addEventListener('mouseleave', function(){ cur.classList.remove('big'); });
+    });
+    (function loop(){
+      cx += (tx-cx)*0.16; cy += (ty-cy)*0.16;
+      cur.style.transform = 'translate3d(' + cx.toFixed(2) + 'px,' + cy.toFixed(2) + 'px,0) translate(-50%,-50%)';
+      requestAnimationFrame(loop);
+    })();
+  }
+
+  var nav = document.querySelector('.nav');
+  window.addEventListener('scroll', function(){
+    nav.classList.toggle('stuck', window.scrollY > 24);
+  }, {passive:true});
+
+  // Hero ring. Two jobs: turn the ring, and work out which card the pointer
+  // is on. The second cannot be left to :hover -- Chrome hit-tests a
+  // preserve-3d ring in DOM order, ignoring depth and backface-visibility, so
+  // it happily reports a card that is turned away and invisible. The geometry
+  // here is the same transform the stylesheet applies, so the two agree.
+  var ring = document.querySelector('.hero-ring');
+  if (ring){
+    var stack   = document.querySelector('.hero-stack');
+    var reel    = document.querySelector('.hero-reel');
+    var faceEls = [].slice.call(ring.querySelectorAll('.hero-face'));
+    // Each face's resting angle, read from the stylesheet so the two cannot drift.
+    var baseA   = faceEls.map(function(f){
+      return parseFloat(getComputedStyle(f).getPropertyValue('--a')) || 0;
+    });
+    var DEG_IDLE = 360 / 46,     // a full turn every 46s
+        DEG_SLOW = 360 / 150;    // pointer anywhere on the ring
+    var angle = 0, speed = DEG_IDLE, last = 0, running = false;
+    var hot = -1, ptrX = 0, ptrY = 0, ptrIn = false;
+    var geom = null;
+    var reduced = window.matchMedia('(prefers-reduced-motion:reduce)');
+
+    // --cardW and --ringR are clamp() expressions, and a custom property's
+    // computed value is the unresolved token stream, so reading them back
+    // gives the literal "clamp(...)" rather than a length. A throwaway element
+    // sized by each one lets the browser resolve them for us.
+    var measure = function(){
+      var probe = document.createElement('span');
+      probe.style.cssText = 'position:absolute;top:0;left:0;height:0;' +
+                            'visibility:hidden;pointer-events:none;width:var(--ringR)';
+      stack.appendChild(probe);
+      var r = probe.getBoundingClientRect().width;
+      probe.style.width = 'var(--cardW)';
+      var w = probe.getBoundingClientRect().width;
+      probe.remove();
+      geom = { p: parseFloat(getComputedStyle(stack).perspective) || 900,
+               r: r, w: w, h: w * 16 / 9, cx: 0, cy: 0 };
+      locate();
+    };
+    // The ring's centre on screen changes with every scroll, so it is read
+    // fresh each frame rather than cached.
+    var locate = function(){
+      if (!geom) return;
+      var b = stack.getBoundingClientRect();
+      geom.cx = b.left + b.width / 2;
+      geom.cy = b.top + b.height / 2;
+    };
+
+    // The face's four corners, projected exactly the way the browser projects
+    // them: rotateY about the ring centre, translateZ out to the radius, then
+    // the stack's perspective divide.
+    var corners = function(i){
+      var phi = (angle + baseA[i]) * Math.PI / 180;
+      var c = Math.cos(phi), s = Math.sin(phi), out = [];
+      for (var k = 0; k < 4; k++){
+        var u = (k === 0 || k === 3) ? -geom.w / 2 : geom.w / 2;
+        var v = (k < 2) ? -geom.h / 2 : geom.h / 2;
+        var z = -u * s + geom.r * c;
+        var sc = geom.p / (geom.p - z);
+        out.push([geom.cx + (u * c + geom.r * s) * sc, geom.cy + v * sc]);
+      }
+      return out;
+    };
+    var inQuad = function(x, y, q){
+      var hit = false;
+      for (var a = 0, b = 3; a < 4; b = a++){
+        if ((q[a][1] > y) !== (q[b][1] > y) &&
+            x < (q[b][0] - q[a][0]) * (y - q[a][1]) / (q[b][1] - q[a][1]) + q[a][0]) hit = !hit;
+      }
+      return hit;
+    };
+
+    var pick = function(){
+      if (!ptrIn || !geom) return -1;
+      var best = -1, bestFacing = 0.05;      // only cards actually facing us
+      for (var i = 0; i < faceEls.length; i++){
+        var facing = Math.cos((angle + baseA[i]) * Math.PI / 180);
+        if (facing <= bestFacing) continue;
+        if (inQuad(ptrX, ptrY, corners(i))){ bestFacing = facing; best = i; }
+      }
+      return best;
+    };
+
+    var applyHot = function(){
+      var next = pick();
+      if (next === hot) return;
+      if (hot >= 0) faceEls[hot].classList.remove('is-hot');
+      hot = next;
+      if (hot >= 0) faceEls[hot].classList.add('is-hot');
+      ring.classList.toggle('has-hot', hot >= 0);
+    };
+
+    // Asleep on phones, where the ring is display:none, so no frame loop runs
+    // where there is nothing to turn.
+    var asleep = function(){ return ring.offsetParent === null; };
+
+    var frame = function(now){
+      if (asleep()){ running = false; last = 0; return; }
+      var dt = last ? Math.min((now - last) / 1000, 0.1) : 0;
+      last = now;
+      if (!reduced.matches){
+        var want = hot >= 0 ? 0 : (ptrIn ? DEG_SLOW : DEG_IDLE);
+        speed += (want - speed) * (1 - Math.exp(-dt / 0.3));
+        angle = (angle + speed * dt) % 360;
+        ring.style.setProperty('--spin', angle + 'deg');
+      }
+      // Re-picked every frame, not just on pointermove: the ring keeps turning
+      // under a pointer that is holding still.
+      locate();
+      applyHot();
+      requestAnimationFrame(frame);
+    };
+
+    var start = function(){
+      if (asleep() || running) return;
+      running = true; last = 0; measure();
+      requestAnimationFrame(frame);
+    };
+
+    reel.addEventListener('pointermove', function(e){
+      if (e.pointerType === 'touch') return;
+      ptrIn = true; ptrX = e.clientX; ptrY = e.clientY;
+      if (!running){ locate(); applyHot(); }   // reduced motion: no frame loop
+    });
+    reel.addEventListener('pointerleave', function(){ ptrIn = false; applyHot(); });
+
+    measure();
+    start();
+    window.addEventListener('resize', function(){ measure(); start(); });
+    window.addEventListener('scroll', locate, { passive: true });
+    reduced.addEventListener('change', start);
+    document.addEventListener('visibilitychange', function(){ if (!document.hidden) start(); });
+  }
+
+  // Hero ring: the five posters paint immediately as CSS backgrounds; the loops
+  // are fetched only after the page has finished loading, only on screens that
+  // show the ring, and never under reduced motion.
+  var heroVids = [].slice.call(document.querySelectorAll('.hero-video'));
+  if (heroVids.length){
+    var heroOff = function(){
+      return window.matchMedia('(prefers-reduced-motion:reduce)').matches
+          || heroVids[0].offsetParent === null;   // ring is hidden below 1081px
+    };
+    var heroPlay = function(v){
+      if (heroOff() || document.hidden) return;
+      var p = v.play(); if (p && p.catch) p.catch(function(){});
+    };
+    window.addEventListener('load', function(){
+      if (heroOff()) return;
+      heroVids.forEach(function(v){
+        v.setAttribute('preload','auto');
+        // Assigning src starts a load that would abort an immediate play(), so
+        // wait until the element reports it can play. On a warm cache canplay
+        // may already have fired, hence the readyState check.
+        v.addEventListener('canplay', function(){ heroPlay(v); });
+        v.src = v.getAttribute('data-src');
+        if (v.readyState >= 3) heroPlay(v);
+      });
+    });
+    // Opened in a background tab, autoplay is refused and never retried on its own.
+    document.addEventListener('visibilitychange', function(){
+      if (document.hidden) return;
+      heroVids.forEach(function(v){
+        if (v.getAttribute('src') && v.paused) heroPlay(v);
+      });
+    });
+  }
+
+  var lb = document.getElementById('lightbox');
+  var lbv = document.getElementById('lbVideo');
+  var closeBtn = document.getElementById('lbClose');
+  var lastFocus = null;
+
+  function closeLb(){
+    lbv.pause();
+    lbv.removeAttribute('src');
+    lbv.load();
+    lb.hidden = true;
+    document.body.style.overflow = '';
+    if (lastFocus) lastFocus.focus();
+  }
+
+  document.querySelectorAll('.piece-media').forEach(function(card){
+    var v = card.querySelector('video');
+    card.addEventListener('mouseenter', function(){
+      var go = function(){ if (!card.matches(':hover')) return; var p = v.play(); if (p && p.catch) p.catch(function(){}); };
+      if (!v.getAttribute('src')){
+        v.setAttribute('preload','auto');
+        v.addEventListener('canplay', go, { once: true });
+        v.setAttribute('src', v.getAttribute('data-src'));
+      }
+      if (v.readyState >= 3) go();
+    });
+    card.addEventListener('mouseleave', function(){ v.pause(); v.currentTime = 0; });
+    card.addEventListener('click', function(){
+      lastFocus = card;
+      lbv.src = card.getAttribute('data-full');
+      lb.hidden = false;
+      document.body.style.overflow = 'hidden';
+      closeBtn.focus();
+      var p = lbv.play(); if (p && p.catch) p.catch(function(){});
+    });
+  });
+
+  closeBtn.addEventListener('click', closeLb);
+  lb.addEventListener('click', function(e){ if (e.target === lb) closeLb(); });
+  document.addEventListener('keydown', function(e){
+    if (lb.hidden) return;
+    if (e.key === 'Escape'){ closeLb(); return; }
+    if (e.key !== 'Tab') return;
+    // Keep focus inside the dialog while it is open.
+    var items = [closeBtn, lbv];
+    var i = items.indexOf(document.activeElement);
+    var last = items.length - 1;
+    if (e.shiftKey){
+      if (i <= 0){ e.preventDefault(); items[last].focus(); }
+    } else {
+      if (i === last || i === -1){ e.preventDefault(); items[0].focus(); }
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
